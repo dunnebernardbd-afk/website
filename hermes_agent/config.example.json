@@ -1,0 +1,13 @@
+{
+  "agent_name": "Hermes Agent",
+  "environment": "development",
+  "log_level": "INFO",
+  "routing": {
+    "default_queue": "general",
+    "priority_queue": "urgent"
+  },
+  "features": {
+    "auto_acknowledge": true,
+    "escalation_enabled": true
+  }
+}
