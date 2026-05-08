@@ -1,0 +1,5 @@
+[
+  {"kind": "intake", "payload": {"ticket_id": "T-101"}},
+  {"kind": "notification", "payload": {"channel": "sms"}},
+  {"kind": "escalation", "payload": {"incident_id": "INC-22"}}
+]
